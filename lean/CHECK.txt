@@ -1,0 +1,15 @@
+Lean 4 check (2026-12-22, AI Assistant)
+toolchain: leanprover/lean4:v4.37.0-rc2, Mathlib rev f5b7d335 (lake-manifest.json)
+build: lake exe cache get && lake build GZRado   -> Build completed successfully (18609 jobs)
+axioms (lake env lean Ax.lean):
+  GZRado.f_L_U5, op52_l5, f_L_U6, op52_l6, f_L_U7, op52_l7, f_L_U8, op52_l8 : [propext, Classical.choice, Quot.sound]
+no sorry, no native_decide (certificates checked with decide +kernel)
+
+Main statements (GZRado/MainL5.lean .. MainL8.lean):
+  f_L_U5 k (6 <= k)  : IsLeast {n | 1 <= n ∧ Forces k 5 n} (val5 k)   val5 = 90 | 20k (7..9) | 25k (k>=10)
+  f_L_U6 k (7 <= k)  : IsLeast ... (val6 k)   126 | 24k (8..12) | 30k (13..20) | 36k (k>=21)
+  f_L_U7 k (8 <= k)  : IsLeast ... (7 k m7 k) m7 = 3 (8,9) | 4 (10..14) | 5 (15..25) | 7 (k>=26)
+  f_L_U8 k (9 <= k)  : IsLeast ... (8 k m8 k) m8 = 3 (9,10) | 4 (11..16) | 5 (17..34) | 7 (35..52) | 8 (k>=53)
+  op52_l5/6/7/8      : Gaiser–Zavhorodko Open Problem 5.2 holds for l = 5, 6, 7, 8.
+Definitions (GZRado/Basic.lean): Forces k l N := every c : ℕ → Bool has a red (true) solution of
+  x1+...+xk = y or a blue (false) solution of 1/x1+...+1/xl = 1/y, all values in [1, N], repeats allowed.
