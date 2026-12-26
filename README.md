@@ -1,3 +1,11 @@
+> **선행 연구 안내 (2026-12-26 추가).** k = ℓ+1 인 경우(90, 126, 168, 216)와 ℓ = 3, 4 의 값은
+> lean4human 저장소 L4H-20261210-031914-19D6 (2026-12-10) 에 먼저 있습니다. 확인한 범위에서
+> ℓ ≥ 5, k ≥ ℓ+2 의 값은 이 저장소에만 있습니다.
+>
+> *Prior work.* The cases k = l+1 (values 90, 126, 168, 216) and l = 3, 4 appeared earlier in the
+> lean4human repository L4H-20261210-031914-19D6 (2026-12-10). As far as we found, the values for
+> l >= 5 with k >= l+2 are new here.
+
 # Gaiser–Zavhorodko Open Problem 5.2: exact values of f(L_k, U_ℓ) for ℓ = 5, 6, 7, 8
 
 Made with AI assistance (AI Assistant). Status 2026-12-22: ℓ = 5, 6, 7, 8 are proved in Lean 4 + Mathlib
